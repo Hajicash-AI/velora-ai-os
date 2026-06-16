@@ -1,0 +1,21 @@
+[project]
+name = "velora-memory"
+version = "0.1.0"
+description = "Markdown-first memory architecture scaffold for Velora AI."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
+
+[project.optional-dependencies]
+long-term = ["pinecone"]
+research = ["notebooklm-mcp-cli"]
+
+[project.scripts]
+memory = "velora_memory.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true

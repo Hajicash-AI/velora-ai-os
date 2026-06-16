@@ -1,0 +1,15 @@
+.env
+.env.local
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+*.egg-info/
+
+# Local memory integration artifacts
+research/NotebookLM/cache/
+long_term_queue/
